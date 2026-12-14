@@ -58,9 +58,8 @@ export default function Home() {
 
   return (
     <>
-      {/* 1. The cover: hard purple board, ruled lines, the promise set large */}
+      {/* 1. The cover: hard purple board, the promise set large */}
       <section className="hero on-cover" aria-labelledby="hero-title">
-        <div className="hero__ruled ruled" aria-hidden="true" />
         <div className="wrap hero__grid">
           <div className="hero__text">
             <h1 id="hero-title" className="hero__title">
@@ -129,7 +128,7 @@ export default function Home() {
       </div>
 
       {/* 3. Mission: the passage inks in as you read */}
-      <section id="mission" className="section mission on-paper ruled-page" aria-label={missionQuote.kicker}>
+      <section id="mission" className="section mission on-paper" aria-label={missionQuote.kicker}>
         <div className="wrap mission__grid">
           <p className="mission__label label" aria-hidden="true">
             {missionQuote.kicker}
@@ -422,7 +421,6 @@ export default function Home() {
 
       {/* 16. Give: what each amount becomes */}
       <section className="section give on-cover" aria-labelledby="give-title">
-        <div className="give__ruled ruled" aria-hidden="true" />
         <div className="wrap give__grid">
           <div className="give__text">
             <h2 id="give-title" className="h1" data-reveal="lines">

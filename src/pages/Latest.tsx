@@ -55,7 +55,6 @@ function Register() {
   return (
     <>
       <header className="register-hero on-cover">
-        <div className="register-hero__ruled ruled" aria-hidden="true" />
         <div className="wrap register-hero__grid">
           <div className="register-hero__text">
             <nav aria-label="Breadcrumb" className="crumbs" data-reveal="fade">
@@ -384,7 +383,6 @@ function Report({ story }: { story: Story }) {
       </div>
       <article ref={articleRef} className="report" aria-labelledby="report-title">
         <header className="report__hero on-cover">
-          <div className="report__ruled ruled" aria-hidden="true" />
           <div className="wrap report__hero-grid">
             <div className="report__hero-text">
               <nav aria-label="Breadcrumb" className="crumbs" data-reveal="fade">

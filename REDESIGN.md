@@ -29,10 +29,11 @@ All content, facts, photographs and films were checked against the live site, pu
 
 ### Design direction: the savings passbook
 Purple Hope is presented as the members' own passbook: a record kept every week and accounted for. That shows up as:
-- Lilac paper ruled in faint lines, and a deep purple cover band for the hero, closing and footer sections.
+- Plain lilac paper, and a deep purple cover band for the hero, closing and footer sections.
 - Gold reserved for giving, olive as a small accent taken from the logo.
 - Photographs mounted like passbook photos.
 - No rubber stamps anywhere: the organisation asked for them to be removed.
+- No notebook look either: ruled lines, the margin line, dotted leaders and underlines under rows, links and menu items were all removed at the organisation's request. Lists sit on soft tiles and active menu items show as pills.
 - Ledger rows for figures, and handwritten notes for dates and attributions.
 
 ### Motion on every page
@@ -55,7 +56,7 @@ Under `prefers-reduced-motion`, none of this runs. Content shows in its final st
   - A cover with the report number, and a facts row (date, reading time, photographs, film).
   - An overlapping lead photograph with a caption.
   - A sticky "In this report" contents list that tracks the section being read.
-  - Key takeaways set as ruled lines, then the field film.
+  - Key takeaways in a soft card, then the field film.
   - Numbered sections whose photographs open in a lightbox.
   - A sign-off line, a copy-link button, a full-width "Next report" feature, more reports from the register, and a donate prompt.
 

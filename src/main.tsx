@@ -9,6 +9,7 @@ import "./styles/pages.css";
 import "./styles/who.css";
 import "./styles/whatwedo.css";
 import "./styles/engage.css";
+import "./styles/rows.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

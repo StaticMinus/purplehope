@@ -6,7 +6,7 @@ Purple Hope is presented as the women's own savings passbook: a record kept ever
 ## Grounds
 | Token | Light | Dark | Use |
 | --- | --- | --- | --- |
-| `--paper` | #f6f4fb | #140a24 | Main page ground, ruled faintly (`.ruled`, `--rule-gap: 2.25rem`) |
+| `--paper` | #f6f4fb | #140a24 | Main page ground, plain (no ruled lines) |
 | `--paper-2` | #eee9f8 | #1a0f2f | Alternate sections, takeaway cards |
 | `--cover` | #2a0d52 | #0c0517 | Purple cover band: heroes, closing bands, footer (`.on-cover`) |
 | `--ink` / `--ink-2` / `--ink-3` | #1c1328 / #4b4160 / #6c6282 | #f2edfb / #c3b7da / #9d90b6 | Text, in steps; all pass 4.5:1 on paper |
@@ -22,10 +22,10 @@ Purple Hope is presented as the women's own savings passbook: a record kept ever
 
 ## Components
 - **Photo**: always uses the `/media` WebP copies, with real width and height. Mounted photos (`mounted`) get a white border, a slight tilt and a shadow.
-- **Ledger**: figures in rows with dotted leaders.
+- **Ledger**: figures on soft tiles, label on the left, value on the right.
 - **PageHero, SectionHead, CtaBand**: the cover band, a heading with a margin note (shown at ≥1000px only), and the closing band.
 - **Register rows** (Latest): number, handwritten date, title, standfirst, meta. On desktop the report's photograph follows the cursor.
-- **Report**: reading-progress bar, facts row, sticky contents list, ruled takeaways, numbered sections, a PhotoSet (an odd count opens on one wide frame) and a lightbox.
+- **Report**: reading-progress bar, facts row, sticky contents list (active section shown as a soft pill), takeaways card, numbered sections, a PhotoSet (an odd count opens on one wide frame) and a lightbox.
 
 ## Motion (`src/motion/engine.ts`)
 Elements opt in with attributes rather than per-component code:
@@ -39,6 +39,7 @@ With `prefers-reduced-motion`, nothing animates. Content renders in its final st
 ## Rules kept
 - No eyebrow or kicker text above headings; tags and meta sit below titles.
 - No rubber stamps or stamp-style badges (the organisation asked for none).
+- No notebook look: no ruled paper, margin lines, dotted leaders or underlined rows, links or menu items. Lists are soft tiles (`src/styles/rows.css`); active states are pills.
 - No gradient text, decorative glass, side-stripe borders or emoji icons.
 - Gold appears once per view as the action. Violet is for marks, not fills.
 - Every fact comes from purplehopenigeria.org; no invented names or totals.

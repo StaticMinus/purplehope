@@ -6,7 +6,7 @@
      data-reveal="fade"      block rises and fades in
      data-reveal="clip"      photograph uncovered from below while it settles
      data-reveal="mount"     photograph pasted into the passbook: tilts and settles
-     data-reveal="rule"      a ruled line draws across, left to right
+     data-reveal="rule"      a divider line draws across, left to right
      data-reveal="stagger"   direct children enter one after another (capped)
      data-delay="0.2"        extra delay in seconds
      data-parallax="0.15"    drift against the scroll (-1..1)

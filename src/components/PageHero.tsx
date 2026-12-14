@@ -12,11 +12,10 @@ type Props = {
   children?: React.ReactNode;
 };
 
-/** The cover page every inner route opens on: purple board, ruled faintly, title set large. */
+/** The cover page every inner route opens on: purple board, title set large. */
 export function PageHero({ title, lede, crumbs, photo, photoAlt, photoFocus, children }: Props) {
   return (
     <section className={`page-hero on-cover ${photo ? "page-hero--photo" : ""}`}>
-      <div className="page-hero__ruled ruled" aria-hidden="true" />
       <div className="wrap page-hero__grid">
         <div className="page-hero__text">
           <nav aria-label="Breadcrumb" className="crumbs" data-reveal="fade">

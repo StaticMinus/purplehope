@@ -63,7 +63,6 @@ html[data-theme="dark"] .amount[aria-checked="true"] {
   padding: 20px 22px;
   border-radius: var(--r-sm);
   background: var(--paper-2);
-  background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 31px, var(--rule) 31px, var(--rule) 32px);
 }
 .amount-use__text {
   font-size: 1.45rem;
@@ -139,14 +138,12 @@ html[data-theme="dark"] .amount[aria-checked="true"] {
 }
 .contact-lines {
   display: grid;
-  border-top: 1px solid var(--rule-strong);
 }
 .contact-line {
   display: grid;
   grid-template-columns: 24px minmax(0, 1fr);
   gap: 16px;
   padding: 18px 0;
-  border-bottom: 1px solid var(--rule);
   font-weight: 650;
   line-height: 1.4;
 }
@@ -162,7 +159,6 @@ a.contact-line:hover {
   color: var(--violet);
 }
 .give-questions__links .contact-line {
-  border-bottom: 0;
   font-size: 1.125rem;
 }
 .hours {
@@ -317,14 +313,7 @@ html[data-theme="dark"] .on-paper .way {
   padding-top: calc(84px + clamp(48px, 8vw, 112px));
   padding-bottom: clamp(160px, 18vw, 260px);
 }
-.register-hero__ruled,
-.report__ruled {
-  position: absolute;
-  inset: 0;
-  --rule: var(--cover-rule);
-  --rule-gap: 3rem;
-  mask-image: linear-gradient(to bottom, transparent, #000 25%, #000 75%, transparent);
-}
+
 .register-hero__grid {
   position: relative;
   display: grid;
@@ -349,13 +338,11 @@ html[data-theme="dark"] .on-paper .way {
 .register-tally {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  border-top: 1px solid var(--cover-rule);
 }
 .register-tally > div {
   display: grid;
   gap: 6px;
   padding: 18px 0;
-  border-bottom: 1px solid var(--cover-rule);
 }
 .register-tally > div:nth-child(odd) {
   padding-right: 20px;
@@ -488,11 +475,7 @@ html[data-theme="dark"] .on-paper .way {
   position: relative;
 }
 .reg__list {
-  border-top: 1px solid var(--ink);
   counter-reset: reg;
-}
-.reg__list > li {
-  border-bottom: 1px solid var(--rule-strong);
 }
 .reg-row {
   position: relative;
@@ -796,13 +779,11 @@ html[data-theme="dark"] .on-paper .way {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin-top: clamp(32px, 4vw, 56px);
-  border-top: 1px solid var(--cover-rule);
 }
 .report__facts > div {
   display: grid;
   gap: 4px;
   padding: 16px 16px 16px 0;
-  border-bottom: 1px solid var(--cover-rule);
 }
 .report__facts dt {
   color: var(--on-cover-2);
@@ -814,9 +795,6 @@ html[data-theme="dark"] .on-paper .way {
 @media (min-width: 760px) {
   .report__facts {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-  .report__facts > div {
-    border-bottom: 0;
   }
   .report__facts > div + div {
     padding-left: 20px;
@@ -864,7 +842,6 @@ html[data-theme="dark"] .on-paper .way {
   display: grid;
   gap: 14px;
   padding: 20px 0 4px;
-  border-top: 1px solid var(--ink);
 }
 .report__toc ol {
   display: grid;
@@ -875,7 +852,6 @@ html[data-theme="dark"] .on-paper .way {
   grid-template-columns: 30px minmax(0, 1fr);
   gap: 8px;
   padding: 10px 0;
-  border-bottom: 1px solid var(--rule);
   font-size: var(--t-small);
   line-height: 1.4;
   color: var(--ink-2);
@@ -937,8 +913,6 @@ html[data-theme="dark"] .on-paper .way {
   padding: clamp(24px, 3vw, 36px);
   border-radius: var(--r-md);
   background: var(--paper-2);
-  background-image: repeating-linear-gradient(to bottom, transparent 0 calc(var(--rule-gap) - 1px), var(--rule) calc(var(--rule-gap) - 1px) var(--rule-gap));
-  background-position: 0 14px;
 }
 .report__glance ol {
   display: grid;
@@ -976,7 +950,6 @@ html[data-theme="dark"] .on-paper .way {
   gap: 16px;
   align-items: baseline;
   padding-top: 20px;
-  border-top: 1px solid var(--rule-strong);
 }
 .report__section-no {
   font-family: var(--font-display);
@@ -1069,7 +1042,6 @@ html[data-theme="dark"] .on-paper .way {
   align-items: center;
   gap: 20px;
   padding-top: 28px;
-  border-top: 1px solid var(--ink);
 }
 .report__sign p {
   display: grid;
@@ -1237,10 +1209,6 @@ html[data-theme="dark"] .on-paper .way {
 }
 .search-page__results {
   display: grid;
-  border-top: 1px solid var(--rule);
-}
-.search-page__results li {
-  border-bottom: 1px solid var(--rule);
 }
 .search-page__popular {
   padding: 0;
@@ -1255,12 +1223,7 @@ html[data-theme="dark"] .on-paper .way {
   padding-block: 140px 96px;
   overflow: hidden;
 }
-.not-found__ruled {
-  position: absolute;
-  inset: 0;
-  --rule: var(--cover-rule);
-  --rule-gap: 3.25rem;
-}
+
 .not-found__inner {
   position: relative;
   display: grid;
@@ -1319,7 +1282,6 @@ html[data-theme="dark"] .on-paper .way {
 }
 .legal__contact {
   padding-top: 24px;
-  border-top: 1px solid var(--rule);
 }
 @media (min-width: 960px) {
   .legal {

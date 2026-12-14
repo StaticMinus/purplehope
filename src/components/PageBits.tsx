@@ -2,7 +2,7 @@ import { Link, NavLink } from "react-router-dom";
 import { Icon } from "./Icon";
 import { Button } from "./Button";
 
-/** Passbook entries: numbered rows of title and body, ruled between. */
+/** Passbook entries: numbered rows of title and body. */
 export function Entries({
   items,
   numbering = "number",
@@ -84,7 +84,6 @@ export function CtaBand({
 }) {
   return (
     <section className="cta-band on-cover" aria-label={title}>
-      <div className="cta-band__ruled ruled" aria-hidden="true" />
       <div className="wrap cta-band__inner">
         <h2 className="cta-band__title h1" data-reveal="lines">
           {title}

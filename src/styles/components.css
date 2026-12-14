@@ -428,13 +428,6 @@ html[data-theme="dark"] .logo__dove-white {
   z-index: 55;
   overflow-y: auto;
   overscroll-behavior: contain;
-  background-image: repeating-linear-gradient(
-    to bottom,
-    transparent 0,
-    transparent calc(var(--rule-gap) * 2 - 1px),
-    var(--cover-rule) calc(var(--rule-gap) * 2 - 1px),
-    var(--cover-rule) calc(var(--rule-gap) * 2)
-  );
 }
 .sheet__inner {
   display: grid;
@@ -604,7 +597,6 @@ html[data-theme="dark"] .photo--mounted {
   gap: 14px;
   min-height: calc(var(--rule-gap) * 2);
   padding-block: 14px 10px;
-  border-bottom: 1px solid var(--rule);
 }
 .ledger__label {
   display: grid;
@@ -619,11 +611,6 @@ html[data-theme="dark"] .photo--mounted {
 }
 .ledger__leader {
   align-self: end;
-  height: 2px;
-  margin-bottom: 0.55em;
-  background-image: radial-gradient(circle, var(--rule-strong) 1px, transparent 1.4px);
-  background-size: 7px 2px;
-  background-repeat: repeat-x;
 }
 .ledger__value {
   margin: 0;
@@ -667,7 +654,6 @@ html[data-theme="dark"] .photo--mounted {
   .section-head--split .section-head__label {
     display: block;
     padding-top: 0.9em;
-    border-top: 1px solid var(--rule-strong);
     align-self: start;
     margin-top: 0.35em;
   }
@@ -704,14 +690,7 @@ html[data-theme="dark"] .photo--mounted {
   padding-top: calc(84px + clamp(48px, 9vw, 120px));
   padding-bottom: clamp(64px, 9vw, 128px);
 }
-.page-hero__ruled {
-  position: absolute;
-  inset: 0;
-  --rule: var(--cover-rule);
-  --rule-gap: 3rem;
-  opacity: 0.9;
-  mask-image: linear-gradient(to bottom, transparent, #000 30%, #000 80%, transparent);
-}
+
 .page-hero__grid {
   position: relative;
   display: grid;

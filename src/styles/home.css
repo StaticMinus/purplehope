@@ -12,23 +12,7 @@
   padding-bottom: clamp(88px, 10vw, 128px);
   overflow: hidden;
 }
-.hero__ruled {
-  position: absolute;
-  inset: 0;
-  --rule: var(--cover-rule);
-  --rule-gap: 3.25rem;
-  mask-image: linear-gradient(to bottom, transparent 0, #000 22%, #000 78%, transparent);
-}
-/* The margin line of the page, faint, down the left */
-.hero::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: max(calc(var(--gutter) * 0.5), calc((100vw - var(--max)) / 2 - var(--gutter) * 0.5));
-  width: 1px;
-  background: rgba(242, 179, 61, 0.28);
-}
+
 .hero__grid {
   position: relative;
   display: grid;
@@ -148,16 +132,6 @@
   }
 }
 
-/* ---------- Mission ---------- */
-.ruled-page {
-  background-image: repeating-linear-gradient(
-    to bottom,
-    transparent 0,
-    transparent calc(var(--rule-gap) * 1.6 - 1px),
-    var(--rule) calc(var(--rule-gap) * 1.6 - 1px),
-    var(--rule) calc(var(--rule-gap) * 1.6)
-  );
-}
 .mission__grid {
   display: grid;
   gap: 24px;
@@ -200,7 +174,6 @@
   .mission__label {
     display: block;
     padding-top: 0.9em;
-    border-top: 1px solid var(--rule-strong);
     align-self: start;
     margin-top: 0.6em;
   }
@@ -275,13 +248,11 @@
 /* ---------- Why it matters ---------- */
 .why__list {
   display: grid;
-  border-top: 1px solid var(--cover-rule);
 }
 .why__item {
   display: grid;
   gap: 10px 32px;
   padding-block: 32px;
-  border-bottom: 1px solid var(--cover-rule);
 }
 .why__num {
   font-size: 1.75rem;
@@ -446,7 +417,6 @@
 .chapter-list {
   display: grid;
   margin-top: 16px;
-  border-top: 1px solid var(--rule-strong);
 }
 .chapter-list__item {
   display: grid;
@@ -454,7 +424,6 @@
   padding: 16px 12px;
   margin-inline: -12px;
   border-radius: var(--r-sm);
-  border-bottom: 1px solid var(--rule);
   cursor: default;
   transition: background-color var(--dur-fast);
 }
@@ -963,7 +932,6 @@ html[data-theme="dark"] .nmap__state.is-chapter.is-active {
   gap: 32px;
   align-items: center;
   padding-top: 40px;
-  border-top: 1px solid var(--rule);
 }
 .partners-home__grid > div {
   display: grid;
@@ -1007,13 +975,7 @@ html[data-theme="dark"] .partners__item img {
 .give {
   overflow: hidden;
 }
-.give__ruled {
-  position: absolute;
-  inset: 0;
-  --rule: var(--cover-rule);
-  --rule-gap: 3.25rem;
-  mask-image: linear-gradient(to bottom, transparent, #000 25%, #000 75%, transparent);
-}
+
 .give__grid {
   position: relative;
   display: grid;
@@ -1057,12 +1019,8 @@ html[data-theme="dark"] .give__book {
   gap: 16px;
   padding: 18px 10px;
   margin-inline: -10px;
-  border-bottom: 1px solid var(--rule);
   border-radius: var(--r-sm);
   transition: background-color var(--dur-fast);
-}
-.give__list li:last-child .give__row {
-  border-bottom: 0;
 }
 .give__row:hover {
   background: var(--paper-2);

@@ -188,17 +188,6 @@ html {
   --violet-wash: rgba(200, 176, 255, 0.14);
 }
 
-/* Ruled passbook paper: faint lines every --rule-gap, a margin line on wide screens. */
-.ruled {
-  background-image: repeating-linear-gradient(
-    to bottom,
-    transparent 0,
-    transparent calc(var(--rule-gap) - 1px),
-    var(--rule) calc(var(--rule-gap) - 1px),
-    var(--rule) var(--rule-gap)
-  );
-}
-
 /* Type helpers */
 .display {
   font-size: var(--t-display);

@@ -102,13 +102,11 @@
 /* Passbook entries */
 .entries {
   display: grid;
-  border-top: 1px solid var(--rule-strong);
 }
 .entry {
   display: grid;
   gap: 8px 32px;
   padding-block: 28px;
-  border-bottom: 1px solid var(--rule);
 }
 .entry__num {
   font-size: 1.6rem;
@@ -123,12 +121,6 @@
 .entry__body {
   color: var(--ink-2);
   max-width: 56ch;
-}
-.entries--cover {
-  border-top-color: var(--cover-rule);
-}
-.entries--cover .entry {
-  border-bottom-color: var(--cover-rule);
 }
 .entries--cover .entry__num {
   color: var(--gold);
@@ -147,7 +139,6 @@
 /* Index rows linking to sub-pages */
 .index-list {
   display: grid;
-  border-top: 1px solid var(--rule-strong);
 }
 .index-row {
   position: relative;
@@ -156,7 +147,6 @@
   gap: 6px 24px;
   align-items: center;
   padding: 26px 8px;
-  border-bottom: 1px solid var(--rule);
   transition: background-color var(--dur), padding var(--dur) var(--ease-out);
 }
 .index-row__title {
@@ -230,13 +220,7 @@
   overflow: hidden;
   padding-block: clamp(96px, 12vw, 168px);
 }
-.cta-band__ruled {
-  position: absolute;
-  inset: 0;
-  --rule: var(--cover-rule);
-  --rule-gap: 3.25rem;
-  mask-image: linear-gradient(to bottom, transparent, #000 30%, #000 70%, transparent);
-}
+
 .cta-band__inner {
   position: relative;
   display: grid;
@@ -270,7 +254,6 @@
   grid-template-columns: 1fr 1fr;
   gap: 16px;
   padding-block: 48px;
-  border-top: 1px solid var(--rule);
 }
 .page-pager__link {
   display: grid;
@@ -295,39 +278,39 @@
   color: var(--violet);
 }
 
-/* Cards in a ruled grid (values, outcomes, practices) */
-.ruled-grid {
+/* Soft cards in a grid (values, leaders, practices, giving) */
+.card-grid {
   display: grid;
-  border-top: 1px solid var(--rule-strong);
-  border-left: 1px solid var(--rule);
+  gap: clamp(12px, 1.6vw, 20px);
 }
-.ruled-grid > * {
+.card-grid > * {
   padding: clamp(24px, 3vw, 40px);
-  border-right: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
+  border-radius: var(--r-md);
+  background: var(--paper-2);
+}
+.on-paper-2 .card-grid > * {
+  background: var(--paper);
 }
 @media (min-width: 760px) {
-  .ruled-grid--2 {
+  .card-grid--2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .ruled-grid--3 {
+  .card-grid--3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (min-width: 1100px) {
-  .ruled-grid--3 {
+  .card-grid--3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
-.on-cover .ruled-grid,
-.on-cover .ruled-grid > * {
-  border-color: var(--cover-rule);
+.on-cover .card-grid > * {
+  background: var(--cover-2);
 }
 
 /* Document rows (downloads, transparency) */
 .doc-list {
   display: grid;
-  border-top: 1px solid var(--rule-strong);
 }
 .doc-row {
   display: grid;
@@ -335,7 +318,6 @@
   align-items: center;
   gap: 18px;
   padding: 20px 4px;
-  border-bottom: 1px solid var(--rule);
 }
 .doc-row__type {
   display: grid;

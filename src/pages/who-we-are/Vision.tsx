@@ -12,7 +12,7 @@ export default function Vision() {
     <>
       <PageHero title={vision.title} crumbs={whoCrumbs("Vision")} photo="scholars-table" />
       <WhoNav />
-      <section className="section on-paper ruled-page" aria-label="Vision statement">
+      <section className="section on-paper" aria-label="Vision statement">
         <div className="wrap">
           <p className="statement" data-reveal="words">
             {vision.statement}

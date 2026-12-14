@@ -1,0 +1,118 @@
+/* Lists read as soft tiles, never as underlined notebook rows. */
+.reg__list,
+.index-list,
+.doc-list,
+.search-page__results,
+.entries,
+.chapter-list,
+.scholar-reports,
+.why__list,
+.contact-lines,
+.ledger {
+  display: grid;
+  gap: 10px;
+}
+.reg__list > li,
+.index-row,
+.doc-row,
+.search-page__results li,
+.entry,
+.chapter-list__item,
+.ledger__row,
+.contact-line {
+  border-radius: var(--r-md);
+  background: var(--paper-2);
+}
+.index-row,
+.doc-row,
+.entry,
+.ledger__row,
+.contact-line {
+  padding-inline: clamp(18px, 2.4vw, 28px);
+}
+.chapter-list__item {
+  margin-inline: 0;
+}
+.search-page__results li {
+  padding-inline: 18px;
+}
+.on-paper-2 .reg__list > li,
+.on-paper-2 .index-row,
+.on-paper-2 .doc-row,
+.on-paper-2 .entry,
+.on-paper-2 .ledger__row,
+.on-paper-2 .contact-line,
+.on-paper-2 .chapter-list__item {
+  background: var(--paper);
+}
+.entries--cover .entry,
+.why__item,
+.scholar-reports__link {
+  border-radius: var(--r-md);
+  background: var(--cover-2);
+  padding-inline: clamp(18px, 2.4vw, 28px);
+}
+.give__list {
+  display: grid;
+  gap: 6px;
+}
+.register-tally,
+.report__facts {
+  gap: 18px 32px;
+}
+
+/* No underlines anywhere: links, menus and the contents list mark state with colour and a soft pill. */
+.text-link,
+.arrow-link span {
+  background-image: none;
+  padding-bottom: 0;
+}
+.text-link:hover {
+  color: var(--ink);
+}
+.site-nav__link::after,
+.section-nav__link::after,
+.report__toc a::after {
+  content: none;
+}
+.site-nav__link {
+  height: 36px;
+  border-radius: 999px;
+  transition: opacity var(--dur-fast), background-color var(--dur-fast);
+}
+.site-nav__link:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+.site-nav__link.active,
+.site-nav__link.is-active {
+  opacity: 1;
+  background: rgba(242, 179, 61, 0.18);
+}
+.site-header.is-scrolled .site-nav__link:hover {
+  background: var(--paper-2);
+}
+.site-header.is-scrolled .site-nav__link.active,
+.site-header.is-scrolled .site-nav__link.is-active {
+  background: var(--violet-wash);
+  color: var(--violet);
+}
+.section-nav__link {
+  height: 40px;
+  margin-block: 10px;
+  border-radius: 999px;
+  transition: color var(--dur-fast), background-color var(--dur-fast);
+}
+.section-nav__link:hover {
+  background: var(--paper-2);
+}
+.section-nav__link.active {
+  background: var(--violet-wash);
+}
+.report__toc a {
+  padding-inline: 10px;
+  border-radius: var(--r-sm);
+  transition: color var(--dur-fast), background-color var(--dur-fast);
+}
+.report__toc a[aria-current="true"] {
+  background: var(--violet-wash);
+}

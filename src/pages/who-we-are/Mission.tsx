@@ -12,7 +12,7 @@ export default function Mission() {
     <>
       <PageHero title={mission.title} crumbs={whoCrumbs("Mission")} photo="podium-speaker" />
       <WhoNav />
-      <section className="section on-paper ruled-page" aria-label="Mission statement">
+      <section className="section on-paper" aria-label="Mission statement">
         <div className="wrap">
           <p className="statement" data-reveal="words">
             {mission.statement}

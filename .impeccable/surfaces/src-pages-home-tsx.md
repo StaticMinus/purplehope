@@ -25,3 +25,4 @@ FORM: Assigned grounded candidate 4 (esusu savings passbook), re-roll round 1, s
 FINISH: "unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance"
 
 REVISION (14 Dec 2026): every rubber stamp was removed at the client's request. The passbook idea now rests on ruled paper, mounted photos, ledger rows and handwritten entries only.
+REVISION (15 Dec 2026): the ruled paper, margin line, dotted leaders and all underlines were removed at the client's request. Lists are soft tiles; active states are pills.

@@ -99,7 +99,7 @@ export default function Donate() {
           <h2 id="confidence-title" className="h2 block-title" data-reveal="lines">
             Give with confidence
           </h2>
-          <ul className="ruled-grid ruled-grid--3" data-reveal="stagger">
+          <ul className="card-grid card-grid--3" data-reveal="stagger">
             {donate.assurance.map((a) => (
               <li key={a.title}>
                 <h3 className="h3">{a.title}</h3>

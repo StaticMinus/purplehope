@@ -25,7 +25,7 @@ export default function Leadership() {
                 <span className="hand">“{ourStory.quote.text}”</span>
               </blockquote>
             </article>
-            <ul className="leaders__grid ruled-grid ruled-grid--2" data-reveal="stagger">
+            <ul className="leaders__grid card-grid card-grid--2" data-reveal="stagger">
               {chapters.map((r) => (
                 <li key={r.role} className="leader">
                   <h3 className="leader__role">{r.role}</h3>

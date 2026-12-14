@@ -37,7 +37,7 @@ export default function Governance() {
           <p className="lede" data-reveal="fade">
             The habits that keep the structure honest.
           </p>
-          <ul className="ruled-grid ruled-grid--3 practices" data-reveal="stagger">
+          <ul className="card-grid card-grid--3 practices" data-reveal="stagger">
             {governance.practices.map((p) => (
               <li key={p.title}>
                 <h3 className="h3">{p.title}</h3>

@@ -11,7 +11,7 @@ export default function CoreValues() {
       <WhoNav />
       <section className="section on-paper" aria-label="Values">
         <div className="wrap">
-          <ol className="values ruled-grid ruled-grid--3" data-reveal="stagger">
+          <ol className="values card-grid card-grid--3" data-reveal="stagger">
             {coreValues.items.map((v, n) => (
               <li key={v.title} className="value">
                 <span className="value__num hand" aria-hidden="true">
