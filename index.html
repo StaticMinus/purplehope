@@ -1,22 +1,28 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-NG">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Purple Hope Women Empowerment Initiative Nigeria — Restoring Dignity</title>
-    <meta
-      name="description"
-      content="Purple Hope Women Empowerment Initiative provides education assistance, health advocacy, skills training, and community reintegration programs for women and children affected by Hansen's disease in Nigeria."
-    />
-    <meta name="theme-color" content="#5d24c8" />
+    <meta name="description" content="Purple Hope Women Empowerment Initiative provides education assistance, health advocacy, skills training, and community reintegration programs for women and children affected by Hansen's disease in Nigeria." />
+    <meta name="theme-color" content="#2a0d52" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Purple Hope Women Empowerment Initiative Nigeria" />
-    <meta
-      property="og:description"
-      content="Restoring dignity of women and children affected by Hansen's disease — through education support, health advocacy, vocational training and social inclusion."
-    />
+    <meta property="og:description" content="Restoring dignity of women and children affected by Hansen's disease through education support, health advocacy, vocational training and social inclusion." />
     <meta property="og:site_name" content="Purple Hope Women Empowerment Initiative Nigeria" />
-    <link rel="icon" type="image/png" href="./favicon.png" />
+    <meta property="og:image" content="/media/assembly-purple.webp" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preload" href="/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/sofia-sans-condensed-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("ph-theme");
+          if (!t) t = "light";
+          document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {}
+      })();
+    </script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -27,17 +33,18 @@
         "telephone": "+234-708-790-5965",
         "address": {
           "@type": "PostalAddress",
+          "streetAddress": "2/6 Godwin Omonua Street, Ire Akarie Estate",
           "addressLocality": "Isolo",
           "addressRegion": "Lagos State",
           "addressCountry": "NG"
         },
+        "foundingDate": "2018-10-10",
         "nonprofitStatus": "NonprofitType"
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-CLTPq6lD.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-ByJ2JfHU.css">
   </head>
   <body>
     <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

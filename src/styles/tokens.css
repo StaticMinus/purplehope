@@ -1,0 +1,143 @@
+/* Purple Hope — the passbook. Tokens only; see DESIGN.md for the rules. */
+
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("/fonts/schibsted-grotesk-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("/fonts/schibsted-grotesk-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Sofia Sans Condensed";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/fonts/sofia-sans-condensed-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Sofia Sans Condensed";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/fonts/sofia-sans-condensed-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Kalam";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/kalam-400-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Kalam";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/kalam-700-latin.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: light;
+
+  /* Paper: the passbook page */
+  --paper: #f6f4fb;
+  --paper-2: #eee9f8;
+  --paper-3: #e5ddf4;
+  --rule: #dcd2ef;
+  --rule-strong: #c4b5e3;
+  --margin-line: #c9a4e8;
+
+  /* Ink */
+  --ink: #1c1328;
+  --ink-2: #4b4160;
+  --ink-3: #6c6282;
+
+  /* Cover board: the passbook's hard purple cover */
+  --cover: #2a0d52;
+  --cover-2: #361369;
+  --cover-3: #451a82;
+  --cover-rule: rgba(214, 196, 255, 0.12);
+  --on-cover: #f6f1ff;
+  --on-cover-2: #cbbaf0;
+
+  /* Stamp ink and accents */
+  --violet: #6b2fd6;
+  --violet-deep: #5420b3;
+  --violet-wash: rgba(107, 47, 214, 0.1);
+  --gold: #f2b33d;
+  --gold-deep: #e39a12;
+  --gold-ink: #2b1700;
+  --olive: #5f7d2f;
+
+  /* Type */
+  --font-display: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Sofia Sans Condensed", "Arial Narrow", ui-sans-serif, sans-serif;
+  --font-hand: "Kalam", "Segoe Print", cursive;
+
+  --t-display: clamp(3.1rem, 8.2vw, 6rem);
+  --t-h1: clamp(2.6rem, 6vw, 5rem);
+  --t-h2: clamp(2.1rem, 4.4vw, 3.6rem);
+  --t-h3: clamp(1.35rem, 2vw, 1.7rem);
+  --t-lede: clamp(1.15rem, 1.5vw, 1.375rem);
+  --t-body: 1.0625rem;
+  --t-small: 0.9375rem;
+  --t-label: 0.8125rem;
+
+  /* Space */
+  --gutter: clamp(20px, 4.2vw, 64px);
+  --max: 1320px;
+  --section: clamp(88px, 12vw, 176px);
+  --rule-gap: 2.25rem;
+
+  /* Shape */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-pill: 999px;
+
+  /* Depth: always offset and soft */
+  --shadow-1: 0 1px 2px rgba(28, 19, 40, 0.06), 0 6px 18px -8px rgba(42, 13, 82, 0.18);
+  --shadow-2: 0 2px 4px rgba(28, 19, 40, 0.06), 0 22px 48px -20px rgba(42, 13, 82, 0.35);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur: 280ms;
+  --dur-slow: 560ms;
+}
+
+/* Night theme: the cover becomes the ground, the dove crest stays. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #140a24;
+  --paper-2: #1a0f2f;
+  --paper-3: #22143b;
+  --rule: #2c1f45;
+  --rule-strong: #3c2b5c;
+  --margin-line: #5c3a8a;
+  --ink: #f2edfb;
+  --ink-2: #c3b7da;
+  --ink-3: #9d90b6;
+  --cover: #0c0517;
+  --cover-2: #160b29;
+  --cover-3: #24113f;
+  --violet: #a988ff;
+  --violet-deep: #c2a9ff;
+  --violet-wash: rgba(169, 136, 255, 0.12);
+  --olive: #9bbb5f;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 20px -10px rgba(0, 0, 0, 0.6);
+  --shadow-2: 0 2px 4px rgba(0, 0, 0, 0.4), 0 24px 52px -22px rgba(0, 0, 0, 0.8);
+}

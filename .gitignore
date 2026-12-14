@@ -1,0 +1,8 @@
+node_modules
+dist
+.impeccable/review
+.impeccable/mocks
+.impeccable/config.local.json
+.DS_Store
+tsconfig.tsbuildinfo
+.impeccable/questions
