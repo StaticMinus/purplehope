@@ -222,11 +222,6 @@
 .headline-project__media {
   position: relative;
 }
-.headline-project__stamp {
-  position: absolute;
-  right: -10px;
-  bottom: -22px;
-}
 @media (min-width: 960px) {
   .headline-project {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -303,10 +298,6 @@
   border-radius: var(--r-md);
   background: var(--paper);
   box-shadow: var(--shadow-1), 0 0 0 1px var(--rule);
-}
-.scholar-card__stamp {
-  justify-self: start;
-  margin-bottom: 8px;
 }
 .scholar-card__name {
   font-size: clamp(1.35rem, 2vw, 1.6rem);

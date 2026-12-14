@@ -19,7 +19,7 @@ npm run preview    # serve dist/ locally
 | `src/content/news.ts` | The field reports on Latest (text, photographs, takeaways). |
 | `src/content/media.ts` | The three field films and the photo lookup. |
 | `src/pages/` | One file per page. Who We Are and What We Do have their own folders. |
-| `src/components/` | Shared parts: header, footer, photo, stamp, lightbox, video player and others. |
+| `src/components/` | Shared parts: header, footer, photo, lightbox, video player and others. |
 | `src/motion/engine.ts` | All motion. Elements opt in with `data-reveal`, `data-count`, `data-parallax` and similar attributes. |
 | `src/styles/` | `tokens.css` (colours, type, spacing), `base.css`, then one file per area. |
 | `public/Images/` | Original photographs and films, at the same paths the live site uses. |

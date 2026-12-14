@@ -26,7 +26,6 @@ import {
 import { videos } from "../content/media";
 import { stories } from "../content/news";
 import { Photo } from "../components/Photo";
-import { Stamp } from "../components/Stamp";
 import { Button, ArrowLink } from "../components/Button";
 import { Ledger } from "../components/Ledger";
 import { SectionHead } from "../components/SectionHead";
@@ -101,16 +100,7 @@ export default function Home() {
               eager
               sizes="(max-width: 960px) 86vw, 40vw"
               className="hero__photo"
-            >
-              <Stamp
-                lines={["Lagos · Imo · Enugu · Abia · Ebonyi", "5", "chapters"]}
-                tone="gold"
-                rotate={-14}
-                size={150}
-                className="hero__stamp"
-                label="Five state chapters: Lagos, Imo, Enugu, Abia and Ebonyi"
-              />
-            </Photo>
+            />
             <p className="hero__caption hand" data-reveal="fade" data-delay="1.1">
               Since {org.founded}
             </p>
@@ -160,9 +150,7 @@ export default function Home() {
       <section className="section scholars-feature on-paper-2" aria-labelledby="scholars-title">
         <div className="wrap scholars-feature__grid">
           <div className="scholars-feature__media">
-            <Photo src="scholars-banner" ratio="4/3" mounted reveal="mount" tilt={1.5} sizes="(max-width: 960px) 92vw, 46vw">
-              <Stamp lines={["Sasakawa Leprosy Initiative", "Selected", "2026"]} tone="olive" rotate={10} size={140} className="scholars-feature__stamp" label="Selected for the Sasakawa Young Scholars Program" />
-            </Photo>
+            <Photo src="scholars-banner" ratio="4/3" mounted reveal="mount" tilt={1.5} sizes="(max-width: 960px) 92vw, 46vw" />
             <Photo src="scholars-table" ratio="1/1" reveal="clip" className="scholars-feature__inset" sizes="240px" parallax={0.15} />
           </div>
           <div className="scholars-feature__text">
@@ -190,7 +178,7 @@ export default function Home() {
         <div className="wrap">
           <SectionHead label={overview.kicker} title={overview.title} id="overview-title" />
           <div className="overview__grid">
-            <div className="overview__photos" data-stamp-surface>
+            <div className="overview__photos">
               <Photo src="training-circle" ratio="4/5" mounted reveal="mount" tilt={-2.5} className="overview__p1" sizes="(max-width: 760px) 70vw, 30vw" />
               <Photo src="women-purple" ratio="1/1" mounted reveal="mount" tilt={3} className="overview__p2" sizes="(max-width: 760px) 56vw, 22vw" />
             </div>
@@ -433,7 +421,7 @@ export default function Home() {
       </section>
 
       {/* 16. Give: what each amount becomes */}
-      <section className="section give on-cover" aria-labelledby="give-title" data-stamp-surface>
+      <section className="section give on-cover" aria-labelledby="give-title">
         <div className="give__ruled ruled" aria-hidden="true" />
         <div className="wrap give__grid">
           <div className="give__text">
@@ -464,7 +452,6 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <Stamp lines={["Purple Hope · Restoring dignity", "Thank", "you"]} tone="gold" rotate={12} size={128} className="give__stamp" />
           </div>
         </div>
       </section>

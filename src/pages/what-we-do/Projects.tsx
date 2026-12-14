@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { projects, scholars } from "../../content/site";
 import { PageHero } from "../../components/PageHero";
 import { Photo } from "../../components/Photo";
-import { Stamp } from "../../components/Stamp";
 import { Icon } from "../../components/Icon";
 import { usePageTitle } from "../../usePageTitle";
 import { WwdNav, WwdPager, wwdCrumbs } from "./shared";
@@ -15,7 +14,7 @@ export default function Projects() {
       <WwdNav />
       <section className="section on-paper" aria-labelledby="headline-title">
         <div className="wrap">
-          <Link to={scholars.href} className="headline-project on-cover" data-stamp-surface>
+          <Link to={scholars.href} className="headline-project on-cover">
             <div className="headline-project__text">
               <span className="tag tag--gold">{scholars.kicker}</span>
               <h2 id="headline-title" className="h2">
@@ -28,7 +27,6 @@ export default function Projects() {
             </div>
             <div className="headline-project__media">
               <Photo src="scholars-banner" ratio="4/3" reveal="clip" sizes="(max-width: 960px) 92vw, 44vw" />
-              <Stamp lines={["Sasakawa Leprosy Initiative", "Selected", "2026"]} tone="gold" rotate={-10} size={128} className="headline-project__stamp" />
             </div>
           </Link>
         </div>

@@ -17,7 +17,7 @@ export default function Impact() {
           <div className="split__text impact-ledger">
             <Ledger rows={impact.stats} large />
           </div>
-          <div className="split__media impact-photos" data-stamp-surface>
+          <div className="split__media impact-photos">
             <Photo src="assembly-purple" ratio="4/5" mounted reveal="mount" tilt={-2} sizes="(max-width: 960px) 80vw, 36vw" />
           </div>
         </div>

@@ -62,7 +62,6 @@ export function Photo({
       style={{ ...(ratio ? { aspectRatio: ratio } : { aspectRatio: `${m.w}/${m.h}` }), ...style }}
       data-reveal={reveal || undefined}
       data-tilt={tilt}
-      data-stamp-surface={mounted ? "" : undefined}
     >
       <div className="photo__frame">{img}</div>
       {children}

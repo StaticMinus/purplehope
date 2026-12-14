@@ -8,7 +8,7 @@ export default function WhoWeAre() {
   usePageTitle("Who We Are", whoWeAre.lede);
   return (
     <>
-      <PageHero title={whoWeAre.title} crumbs={whoCrumbs()} photo="assembly-purple" photoFocus="50% 35%" stamp={["Established 10 October 2018", "Est.", "2018"]} />
+      <PageHero title={whoWeAre.title} crumbs={whoCrumbs()} photo="assembly-purple" photoFocus="50% 35%" />
       <WhoNav />
       <section className="section on-paper">
         <div className="wrap intro">

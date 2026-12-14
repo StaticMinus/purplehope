@@ -11,7 +11,7 @@ export default function WhatWeDo() {
   usePageTitle("What We Do", whatWeDo.lede);
   return (
     <>
-      <PageHero title={whatWeDo.title} lede={whatWeDo.lede} crumbs={wwdCrumbs()} photo="member-writing" stamp={["Education · Advocacy · Skills · Inclusion", "4", "programs"]} />
+      <PageHero title={whatWeDo.title} lede={whatWeDo.lede} crumbs={wwdCrumbs()} photo="member-writing" />
       <WwdNav />
       <section className="section on-paper" aria-labelledby="four-title">
         <div className="wrap">

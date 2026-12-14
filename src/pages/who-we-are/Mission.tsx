@@ -2,7 +2,6 @@ import { mission } from "../../content/site";
 import { PageHero } from "../../components/PageHero";
 import { Entries } from "../../components/PageBits";
 import { Photo } from "../../components/Photo";
-import { Stamp } from "../../components/Stamp";
 import { ArrowLink } from "../../components/Button";
 import { usePageTitle } from "../../usePageTitle";
 import { WhoNav, WhoPager, whoCrumbs } from "./shared";
@@ -14,13 +13,10 @@ export default function Mission() {
       <PageHero title={mission.title} crumbs={whoCrumbs("Mission")} photo="podium-speaker" />
       <WhoNav />
       <section className="section on-paper ruled-page" aria-label="Mission statement">
-        <div className="wrap" data-stamp-surface>
+        <div className="wrap">
           <p className="statement" data-reveal="words">
             {mission.statement}
           </p>
-          <div className="statement-stamp">
-            <Stamp lines={["Purple Hope Women Empowerment Initiative", "Our", "mission"]} tone="violet" rotate={-10} size={150} />
-          </div>
         </div>
       </section>
       <section className="section on-paper-2" aria-labelledby="pillars-title">

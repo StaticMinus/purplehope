@@ -23,3 +23,5 @@ FIRST VIEWPORT: Full-height cover-board purple field; left 7 columns: "Restoring
 FORM: Assigned grounded candidate 4 (esusu savings passbook), re-roll round 1, seed:e271259ece36e2d2. Raises: one visible step at a time (forge); headlines with weight (alphabet storm); swipeable rack of full-height report cards (skate wall); strict stamped/empty states (one-bit desktop); visible weekly rhythm row (drum machine).
 
 FINISH: "unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance"
+
+REVISION (14 Dec 2026): every rubber stamp was removed at the client's request. The passbook idea now rests on ruled paper, mounted photos, ledger rows and handwritten entries only.

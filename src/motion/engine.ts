@@ -7,7 +7,6 @@
      data-reveal="clip"      photograph uncovered from below while it settles
      data-reveal="mount"     photograph pasted into the passbook: tilts and settles
      data-reveal="rule"      a ruled line draws across, left to right
-     data-reveal="stamp"     a rubber stamp thuds onto the page
      data-reveal="stagger"   direct children enter one after another (capped)
      data-delay="0.2"        extra delay in seconds
      data-parallax="0.15"    drift against the scroll (-1..1)
@@ -191,26 +190,6 @@ function revealRule(el: HTMLElement) {
   );
 }
 
-/* The signature: a rubber stamp thuds down, overshoots its ink, and nudges the paper it lands on. */
-function revealStamp(el: HTMLElement) {
-  const rot = num(el, "data-rotate", -8);
-  const target = el.closest<HTMLElement>("[data-stamp-surface]");
-  const tl = gsap.timeline({
-    delay: delayFor(el) + 0.15,
-    scrollTrigger: { trigger: el, start: "top 85%", once: true },
-  });
-  tl.fromTo(
-    el,
-    { autoAlpha: 0, scale: 1.9, rotate: rot - 14, filter: "blur(3px)" },
-    { autoAlpha: 1, scale: 1, rotate: rot, filter: "blur(0px)", duration: 0.42, ease: "power4.in" }
-  );
-  tl.to(el, { scale: 1.035, duration: 0.07, ease: "power1.out" });
-  tl.to(el, { scale: 1, duration: 0.35, ease: "elastic.out(1, 0.6)" });
-  if (target) {
-    tl.fromTo(target, { y: 0 }, { y: 3, duration: 0.07, ease: "power2.out", yoyo: true, repeat: 1 }, 0.4);
-  }
-}
-
 /* ---------- Numbers ---------- */
 function count(el: HTMLElement) {
   const end = num(el, "data-count");
@@ -342,9 +321,8 @@ export function initMotion(root: HTMLElement) {
       el.textContent = prefix + num(el, "data-count").toLocaleString("en-NG") + suffix;
     });
     qa("[data-weeks] [data-week]", root).forEach((c) => c.style.setProperty("--lit", "1"));
-    // Still pages keep their composition: mounted photos and stamps sit at their angle.
+    // Still pages keep their composition: mounted photos sit at their angle.
     qa('[data-reveal="mount"]', root).forEach((el) => gsap.set(el, { rotate: num(el, "data-tilt", -2.5) }));
-    qa('[data-reveal="stamp"]', root).forEach((el) => gsap.set(el, { rotate: num(el, "data-rotate", -8) }));
     return () => {};
   }
 
@@ -363,8 +341,6 @@ export function initMotion(root: HTMLElement) {
           return revealMount(el);
         case "rule":
           return revealRule(el);
-        case "stamp":
-          return revealStamp(el);
         case "stagger":
           return revealStagger(el);
         default:

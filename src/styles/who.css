@@ -135,14 +135,6 @@ html[data-theme="dark"] .mark-section__dove {
   color: var(--gold);
 }
 
-/* Mission statement stamp */
-.statement-stamp {
-  display: flex;
-  justify-content: flex-end;
-  margin-top: -20px;
-  padding-right: clamp(8px, 4vw, 56px);
-}
-
 /* Vision outcomes */
 .vision__body {
   margin-top: 36px;

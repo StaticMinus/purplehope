@@ -98,12 +98,6 @@
 .hero__photo {
   width: 100%;
 }
-.hero__stamp {
-  position: absolute;
-  z-index: 3;
-  right: -34px;
-  bottom: 56px;
-}
 .hero__caption {
   margin-top: 20px;
   text-align: right;
@@ -148,10 +142,6 @@
   }
   .hero__media {
     width: min(84%, 420px);
-  }
-  .hero__stamp {
-    right: -20px;
-    width: 116px !important;
   }
   .hero__scroll {
     display: none;
@@ -225,12 +215,6 @@
 .scholars-feature__media {
   position: relative;
   padding-bottom: 64px;
-}
-.scholars-feature__stamp {
-  position: absolute;
-  z-index: 3;
-  top: -42px;
-  right: -18px;
 }
 .scholars-feature__inset {
   position: absolute !important;
@@ -1099,11 +1083,6 @@ html[data-theme="dark"] .give__book {
   font-weight: 600;
   line-height: 1.35;
 }
-.give__stamp {
-  position: absolute;
-  right: -28px;
-  top: -52px;
-}
 @media (min-width: 1000px) {
   .give__grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -1115,10 +1094,6 @@ html[data-theme="dark"] .give__book {
   }
   .give__use {
     grid-column: 1 / 2;
-  }
-  .give__stamp {
-    right: -8px;
-    width: 104px !important;
   }
 }
 

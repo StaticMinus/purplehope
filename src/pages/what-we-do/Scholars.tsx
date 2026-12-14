@@ -4,7 +4,6 @@ import { stories } from "../../content/news";
 import { videos } from "../../content/media";
 import { PageHero } from "../../components/PageHero";
 import { Photo } from "../../components/Photo";
-import { Stamp } from "../../components/Stamp";
 import { Ledger } from "../../components/Ledger";
 import { Entries, CtaBand } from "../../components/PageBits";
 import { VideoPlayer } from "../../components/VideoPlayer";
@@ -23,7 +22,6 @@ export default function Scholars() {
         lede={scholars.lede}
         crumbs={wwdCrumbs("Sasakawa Young Scholars", { label: "Projects", href: "/what-we-do/projects" })}
         photo="scholars-banner"
-        stamp={["Sasakawa Leprosy Initiative", "Selected", "2026"]}
       />
       <WwdNav />
       <section className="section on-paper" aria-labelledby="announce-title">
@@ -53,9 +51,10 @@ export default function Scholars() {
           <ul className="scholar-cards" data-reveal="stagger">
             {scholars.scholarsList.map((s) => (
               <li key={s.name} className="scholar-card">
-                <Stamp shape="rect" lines={[s.state.replace(" State", ""), `Age ${s.age}`]} tone="olive" rotate={-4} size={168} className="scholar-card__stamp" animate={false} />
                 <h3 className="scholar-card__name">{s.name}</h3>
-                <p className="scholar-card__meta label">{s.state}</p>
+                <p className="scholar-card__meta label">
+                  {s.state} · Age {s.age}
+                </p>
                 <blockquote className="scholar-card__quote">“{s.quote}”</blockquote>
               </li>
             ))}

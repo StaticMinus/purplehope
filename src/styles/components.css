@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Shared components: header, sheet, buttons, logo, footer, photo, stamp,
+   Shared components: header, sheet, buttons, logo, footer, photo,
    ledger, chips, search, lightbox, video, page hero, section head.
    ========================================================================== */
 
@@ -592,52 +592,6 @@ html[data-theme="dark"] .photo--mounted {
   margin-top: 0;
 }
 
-/* ---------- Stamp ---------- */
-.stamp {
-  display: inline-block;
-  pointer-events: none;
-  line-height: 0;
-  mix-blend-mode: multiply;
-}
-html[data-theme="dark"] .stamp,
-.on-cover .stamp {
-  mix-blend-mode: normal;
-}
-.stamp--violet {
-  color: var(--violet);
-}
-.stamp--olive {
-  color: var(--olive);
-}
-.stamp--gold {
-  color: var(--gold);
-}
-.stamp--paper {
-  color: var(--on-cover);
-}
-.stamp svg text {
-  font-family: var(--font-label);
-  text-transform: uppercase;
-}
-.stamp__ring {
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-}
-.stamp__big {
-  font-size: 22px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-}
-.stamp__small {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-}
-.stamp--rect .stamp__big {
-  font-size: 26px;
-}
-
 /* ---------- Ledger ---------- */
 .ledger {
   margin: 0;
@@ -786,12 +740,6 @@ html[data-theme="dark"] .stamp,
   position: relative;
   width: min(100%, 420px);
   justify-self: end;
-}
-.page-hero__stamp {
-  position: absolute;
-  left: -48px;
-  bottom: -36px;
-  z-index: 3;
 }
 @media (min-width: 960px) {
   .page-hero--photo .page-hero__grid {

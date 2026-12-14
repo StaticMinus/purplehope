@@ -3,7 +3,6 @@ import { Link, useSearchParams } from "react-router-dom";
 import { newsCategories, stories, type Story } from "../content/news";
 import { Photo } from "../components/Photo";
 import { Icon } from "../components/Icon";
-import { Stamp } from "../components/Stamp";
 import { Lightbox, type LightboxItem } from "../components/Lightbox";
 import { VideoPlayer } from "../components/VideoPlayer";
 import { CtaBand } from "../components/PageBits";
@@ -108,7 +107,6 @@ function Register() {
         <div className="wrap dispatch__grid">
           <Link to={`/latest?story=${lead.id}`} className="dispatch__photo" aria-hidden="true" tabIndex={-1}>
             <Photo src={lead.leadImage} alt="" ratio="4/3" mounted reveal="mount" tilt={-1.5} eager sizes="(max-width: 960px) 92vw, 56vw" />
-            <Stamp lines={["Purple Hope · Field report", "No.", numberOf(lead)]} tone="gold" rotate={-12} size={124} className="dispatch__stamp" />
             <span className="dispatch__note hand">The latest entry in the register</span>
           </Link>
           <div className="dispatch__text">
@@ -412,7 +410,6 @@ function Report({ story }: { story: Story }) {
                 </span>
               </p>
             </div>
-            <Stamp lines={["Purple Hope · Official report", "Filed", shortDate(story.date)]} tone="gold" rotate={9} size={150} className="report__stamp" />
           </div>
           <div className="wrap">
             <dl className="report__facts" data-reveal="stagger">
@@ -540,7 +537,6 @@ function Report({ story }: { story: Story }) {
             ) : null}
 
             <footer className="report__sign" data-reveal="fade">
-              <Stamp lines={["Purple Hope Women Empowerment Initiative", "Official", "report"]} tone="violet" rotate={-8} size={112} />
               <p>
                 <span className="hand report__sign-line">Purple Hope Women Empowerment Initiative Nigeria</span>
                 <span className="label">

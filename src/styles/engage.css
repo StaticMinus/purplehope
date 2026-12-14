@@ -100,10 +100,6 @@ html[data-theme="dark"] .amount[aria-checked="true"] {
   font-weight: 700;
   color: var(--gold);
 }
-.bank__stamp {
-  justify-self: end;
-  margin-top: 8px;
-}
 @media (min-width: 1000px) {
   .give-page__grid {
     grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
@@ -418,12 +414,6 @@ html[data-theme="dark"] .on-paper .way {
 .dispatch__photo:hover .photo img {
   transform: scale(1.035);
 }
-.dispatch__stamp {
-  position: absolute;
-  right: clamp(-12px, -1vw, 0px);
-  top: clamp(-36px, -3vw, -20px);
-  z-index: 2;
-}
 .dispatch__note {
   display: block;
   margin-top: 14px;
@@ -492,7 +482,6 @@ html[data-theme="dark"] .on-paper .way {
     flex: none;
   }
 }
-
 
 /* Register rows */
 .reg {
@@ -802,9 +791,6 @@ html[data-theme="dark"] .on-paper .way {
   text-transform: uppercase;
   color: var(--on-cover-2);
 }
-.report__stamp {
-  display: none;
-}
 .report__facts {
   position: relative;
   display: grid;
@@ -840,10 +826,6 @@ html[data-theme="dark"] .on-paper .way {
 @media (min-width: 1000px) {
   .report__hero-grid {
     grid-template-columns: minmax(0, 1fr) auto;
-  }
-  .report__stamp {
-    display: block;
-    margin-top: 56px;
   }
 }
 

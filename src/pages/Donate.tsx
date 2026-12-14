@@ -2,7 +2,6 @@ import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { donate, org } from "../content/site";
 import { PageHero } from "../components/PageHero";
-import { Stamp } from "../components/Stamp";
 import { Icon } from "../components/Icon";
 import { usePageTitle } from "../usePageTitle";
 import { openMail } from "../components/Form";
@@ -33,10 +32,10 @@ export default function Donate() {
 
   return (
     <>
-      <PageHero title={donate.title} lede={donate.lede} crumbs={[{ label: "Home", href: "/" }, { label: "Donate" }]} photo="group-photo" stamp={["Purple Hope · Restoring dignity", "Thank", "you"]} />
+      <PageHero title={donate.title} lede={donate.lede} crumbs={[{ label: "Home", href: "/" }, { label: "Donate" }]} photo="group-photo" />
       <section className="section on-paper give-page" aria-labelledby="amount-title">
         <div className="wrap give-page__grid">
-          <div className="give-form sheet-card" data-stamp-surface>
+          <div className="give-form sheet-card">
             <h2 id="amount-title" className="h3">
               Choose your impact
             </h2>
@@ -91,7 +90,6 @@ export default function Donate() {
             <a className="btn btn--ghost btn--md" href={`mailto:${org.email}?subject=${encodeURIComponent("Bank transfer details")}`}>
               <span className="btn__label">Email the office</span>
             </a>
-            <Stamp shape="rect" lines={["Pending", "confirmation"]} tone="gold" rotate={-6} size={170} className="bank__stamp" />
           </aside>
         </div>
       </section>

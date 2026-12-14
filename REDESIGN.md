@@ -24,21 +24,22 @@ All content, facts, photographs and films were checked against the live site, pu
 - Main bundle is 97 KB gzipped, down from about 700 KB raw for the old single bundle. The Nigeria map outlines (80 KB) load only on pages that show the map.
 - Every photograph is re-encoded to WebP at two sizes (`npm run media`), with real width and height, so pages do not jump while images load. Measured layout shift is 0 on every page tested at 375 px and 1280 px.
 - Each page now has its own title and description.
-- Fonts are self-hosted: Schibsted Grotesk for headlines and text, Sofia Sans Condensed for labels and stamps, Kalam for handwritten notes.
+- Fonts are self-hosted: Schibsted Grotesk for headlines and text, Sofia Sans Condensed for labels and tags, Kalam for handwritten notes.
 - Light theme by default, with a dark theme switch. The choice is saved on the visitor's device.
 
 ### Design direction: the savings passbook
-Purple Hope is presented as the members' own passbook: a record kept every week, stamped and accounted for. That shows up as:
+Purple Hope is presented as the members' own passbook: a record kept every week and accounted for. That shows up as:
 - Lilac paper ruled in faint lines, and a deep purple cover band for the hero, closing and footer sections.
-- Gold reserved for giving, olive for "done" stamps.
-- Photographs mounted like passbook photos, plus rubber stamps that land when you scroll to them.
+- Gold reserved for giving, olive as a small accent taken from the logo.
+- Photographs mounted like passbook photos.
+- No rubber stamps anywhere: the organisation asked for them to be removed.
 - Ledger rows for figures, and handwritten notes for dates and attributions.
 
 ### Motion on every page
 Built with GSAP, ScrollTrigger and SplitText, plus Lenis smooth scrolling, at the same level as the XE Intel site:
 - A page-turn wipe on every route change.
 - Headlines reveal line by line, and photographs unclip or settle into their mounts.
-- Figures count up, stamps thud down, the 52-week row fills in, and the approach line draws itself.
+- Figures count up, the 52-week row fills in, and the approach line draws itself.
 - Field reports slide past in a pinned horizontal rack on wide screens.
 
 Under `prefers-reduced-motion`, none of this runs. Content shows in its final state, figures show their totals, and smooth scrolling is off. To preview that state in development, add `?still` to any URL.
@@ -51,12 +52,12 @@ Under `prefers-reduced-motion`, none of this runs. Content shows in its final st
   - "Films from the field": all three real films, laid out so they stand the same height.
 - **Each report:**
   - A reading-progress bar.
-  - A cover with the report number, a facts row (date, reading time, photographs, film) and a "Filed" stamp.
+  - A cover with the report number, and a facts row (date, reading time, photographs, film).
   - An overlapping lead photograph with a caption.
   - A sticky "In this report" contents list that tracks the section being read.
   - Key takeaways set as ruled lines, then the field film.
   - Numbered sections whose photographs open in a lightbox.
-  - A sign-off stamp, a copy-link button, a full-width "Next report" feature, more reports from the register, and a donate prompt.
+  - A sign-off line, a copy-link button, a full-width "Next report" feature, more reports from the register, and a donate prompt.
 
 ### Giving and contact
 - Donate is the one gold action site-wide. The donate page offers preset amounts with "what this pays for", a custom amount, and a bank-details request that opens the visitor's email app. The bank card stays marked "Pending confirmation" until the organisation publishes its account.
